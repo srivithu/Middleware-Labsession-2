@@ -1,0 +1,34 @@
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\bin\Debug\net9.0\ProducerApp.exe
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\bin\Debug\net9.0\ProducerApp.deps.json
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\bin\Debug\net9.0\ProducerApp.runtimeconfig.json
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\bin\Debug\net9.0\ProducerApp.dll
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\bin\Debug\net9.0\ProducerApp.pdb
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\bin\Debug\net9.0\RabbitMQ.Client.dll
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.csproj.AssemblyReference.cache
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.AssemblyInfoInputs.cache
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.AssemblyInfo.cs
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.csproj.CoreCompileInputs.cache
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\Producer.CE93B18E.Up2Date
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.dll
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\refint\ProducerApp.dll
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.pdb
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.genruntimeconfig.cache
+C:\Users\USER\middleware-labs-1\middleware-labs\ProducerApp\obj\Debug\net9.0\ref\ProducerApp.dll
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\bin\Debug\net9.0\ProducerApp.exe
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\bin\Debug\net9.0\ProducerApp.deps.json
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\bin\Debug\net9.0\ProducerApp.runtimeconfig.json
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\bin\Debug\net9.0\ProducerApp.dll
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\bin\Debug\net9.0\ProducerApp.pdb
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\bin\Debug\net9.0\RabbitMQ.Client.dll
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.csproj.AssemblyReference.cache
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.AssemblyInfoInputs.cache
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.AssemblyInfo.cs
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.csproj.CoreCompileInputs.cache
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\Producer.CE93B18E.Up2Date
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.dll
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\refint\ProducerApp.dll
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.pdb
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\ProducerApp.genruntimeconfig.cache
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ProducerApp\obj\Debug\net9.0\ref\ProducerApp.dll

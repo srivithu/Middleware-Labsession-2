@@ -1,0 +1,34 @@
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\bin\Debug\net9.0\ConsumerApp.exe
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\bin\Debug\net9.0\ConsumerApp.deps.json
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\bin\Debug\net9.0\ConsumerApp.runtimeconfig.json
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\bin\Debug\net9.0\ConsumerApp.dll
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\bin\Debug\net9.0\ConsumerApp.pdb
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\bin\Debug\net9.0\RabbitMQ.Client.dll
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.csproj.AssemblyReference.cache
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.AssemblyInfoInputs.cache
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.AssemblyInfo.cs
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.csproj.CoreCompileInputs.cache
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\Consumer.C1CC8D59.Up2Date
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.dll
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\refint\ConsumerApp.dll
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.pdb
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.genruntimeconfig.cache
+C:\Users\USER\middleware-labs-1\middleware-labs\ConsumerApp\obj\Debug\net9.0\ref\ConsumerApp.dll
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\bin\Debug\net9.0\ConsumerApp.exe
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\bin\Debug\net9.0\ConsumerApp.deps.json
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\bin\Debug\net9.0\ConsumerApp.runtimeconfig.json
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\bin\Debug\net9.0\ConsumerApp.dll
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\bin\Debug\net9.0\ConsumerApp.pdb
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\bin\Debug\net9.0\RabbitMQ.Client.dll
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.csproj.AssemblyReference.cache
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.AssemblyInfoInputs.cache
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.AssemblyInfo.cs
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.csproj.CoreCompileInputs.cache
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\Consumer.C1CC8D59.Up2Date
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.dll
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\refint\ConsumerApp.dll
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.pdb
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\ConsumerApp.genruntimeconfig.cache
+C:\Users\srivi\Documents\NVQ Level 6\Semi 2\Docker\middleware-labs\ConsumerApp\obj\Debug\net9.0\ref\ConsumerApp.dll

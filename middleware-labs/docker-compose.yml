@@ -1,0 +1,26 @@
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"     # AMQP port (for .NET apps)
+      - "15672:15672"   # Management UI (open in browser)
+    environment:
+      RABBITMQ_DEFAULT_USER: "rb_user"
+      RABBITMQ_DEFAULT_PASS: "rb_pass123"
+
+  mailhog:
+    image: mailhog/mailhog
+    container_name: mailhog
+    ports:
+      - "1025:1025"     # SMTP port (apps send emails here)
+      - "8025:8025"     # Web UI (view emails in browser)
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    container_name: sqlserver
+    ports:
+      - "1433:1433"     # SQL Server default port
+    environment:
+      SA_PASSWORD: "1234"
+      ACCEPT_EULA: "Y"
